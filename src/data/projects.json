@@ -1,0 +1,27 @@
+{
+    "Starter": [
+
+    ],
+    "Professional": [
+        {
+        "title":"Tech videos",
+        "views":"11K",
+        "thumbnail":"",
+        "video":"https://www.youtube.com/shorts/xI_wsXqTg50",
+        "type": "shots"
+        }
+    ],
+    "Premium": [
+    ],
+    "Youtube": [
+        {
+            "title":"Tech videos",
+            "views":"11K",
+            "thumbnail":"",
+            "video":"https://youtu.be/IL0md0aWn_w?si=-Pb0q32vKWVny0bL",
+            "type":"horizontal"
+        }
+    ],
+    "Documentary": [],
+    "Explaner": []
+  }
